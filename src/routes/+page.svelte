@@ -1,1 +1,5 @@
-<h1>Ebird</h1>
+<script>
+	import Map from '$lib/components/Map.svelte';
+</script>
+
+<Map />

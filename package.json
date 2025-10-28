@@ -27,5 +27,10 @@
 		"tailwindcss": "^4.1.13",
 		"typescript": "^5.9.2",
 		"vite": "^7.1.7"
+	},
+	"dependencies": {
+		"bits-ui": "^2.11.4",
+		"fontnik": "^0.7.4",
+		"maplibre-gl": "^5.8.0"
 	}
 }
